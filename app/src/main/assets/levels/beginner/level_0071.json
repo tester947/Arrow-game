@@ -1,0 +1,22 @@
+{
+  "id": 71,
+  "generatorVersion": 1,
+  "boardSize": 8,
+  "difficulty": "beginner",
+  "seed": 1007435766,
+  "arrows": [
+    {"id":1,"row":0,"col":4,"direction":"RIGHT","length":2},
+    {"id":2,"row":0,"col":7,"direction":"RIGHT","length":2},
+    {"id":3,"row":1,"col":0,"direction":"UP","length":3},
+    {"id":4,"row":1,"col":2,"direction":"DOWN","length":2},
+    {"id":5,"row":1,"col":6,"direction":"RIGHT","length":3},
+    {"id":6,"row":2,"col":2,"direction":"LEFT","length":3},
+    {"id":7,"row":2,"col":7,"direction":"RIGHT","length":3},
+    {"id":8,"row":4,"col":6,"direction":"RIGHT","length":3},
+    {"id":9,"row":5,"col":3,"direction":"DOWN","length":2},
+    {"id":10,"row":5,"col":7,"direction":"DOWN","length":3},
+    {"id":11,"row":6,"col":2,"direction":"DOWN","length":3},
+    {"id":12,"row":6,"col":6,"direction":"UP","length":2},
+    {"id":13,"row":7,"col":0,"direction":"LEFT","length":3}
+  ]
+}

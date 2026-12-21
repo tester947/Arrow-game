@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower: back up game progress and settings to the player's Google account. -->
+<full-backup-content>
+    <include domain="database" path="arrow_escape.db" />
+    <include domain="file" path="datastore/settings.preferences_pb" />
+</full-backup-content>

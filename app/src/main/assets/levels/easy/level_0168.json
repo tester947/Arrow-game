@@ -1,0 +1,30 @@
+{
+  "id": 168,
+  "generatorVersion": 1,
+  "boardSize": 9,
+  "difficulty": "easy",
+  "seed": 1017594479,
+  "arrows": [
+    {"id":1,"row":0,"col":0,"direction":"LEFT","length":2},
+    {"id":2,"row":0,"col":2,"direction":"UP","length":4},
+    {"id":3,"row":0,"col":4,"direction":"UP","length":3},
+    {"id":4,"row":0,"col":5,"direction":"UP","length":3},
+    {"id":5,"row":0,"col":8,"direction":"RIGHT","length":2},
+    {"id":6,"row":1,"col":3,"direction":"UP","length":4},
+    {"id":7,"row":1,"col":6,"direction":"LEFT","length":3},
+    {"id":8,"row":2,"col":0,"direction":"LEFT","length":2},
+    {"id":9,"row":2,"col":8,"direction":"RIGHT","length":2},
+    {"id":10,"row":4,"col":4,"direction":"LEFT","length":2},
+    {"id":11,"row":4,"col":6,"direction":"DOWN","length":3},
+    {"id":12,"row":5,"col":0,"direction":"LEFT","length":3},
+    {"id":13,"row":5,"col":6,"direction":"RIGHT","length":2},
+    {"id":14,"row":5,"col":8,"direction":"UP","length":2},
+    {"id":15,"row":6,"col":1,"direction":"LEFT","length":4},
+    {"id":16,"row":6,"col":5,"direction":"LEFT","length":2},
+    {"id":17,"row":6,"col":7,"direction":"DOWN","length":4},
+    {"id":18,"row":7,"col":2,"direction":"LEFT","length":4},
+    {"id":19,"row":7,"col":7,"direction":"RIGHT","length":2},
+    {"id":20,"row":8,"col":0,"direction":"LEFT","length":4},
+    {"id":21,"row":8,"col":4,"direction":"LEFT","length":4}
+  ]
+}

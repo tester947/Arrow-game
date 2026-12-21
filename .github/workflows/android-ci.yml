@@ -1,0 +1,93 @@
+name: Arrow Escape Android CI
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - "feature/**"
+      - "bugfix/**"
+      - "release/**"
+  pull_request:
+    branches:
+      - main
+      - develop
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Build, lint and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      # Non-sensitive configuration from GitHub Variables. CI always uses Google's test ad units.
+      APP_NAME: ${{ vars.APP_NAME || 'Arrow Escape' }}
+      APPLICATION_ID: ${{ vars.APPLICATION_ID || 'com.arrowescape.game' }}
+      LEVEL_COUNT: ${{ vars.LEVEL_COUNT || '1000' }}
+      ENABLE_ADS: "true"
+      ENABLE_TEST_ADS: "true"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Configure Android SDK
+        uses: android-actions/setup-android@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Validate level catalogue (independent Python checker)
+        run: python3 scripts/validate_levels.py app/src/main/assets/levels --min-levels "$LEVEL_COUNT"
+
+      - name: Puzzle engine tests (solver, generator stress, all-level integrity)
+        run: ./gradlew :core:engine:test
+
+      - name: App unit and Compose UI tests (Robolectric)
+        run: ./gradlew :app:testDebugUnitTest
+
+      - name: Android lint
+        run: ./gradlew :app:lintDebug
+
+      - name: Build debug APK
+        run: ./gradlew :app:assembleDebug
+
+      - name: Build release AAB (unsigned, R8)
+        run: ./gradlew :app:bundleRelease
+
+      - name: Upload build
+        uses: actions/upload-artifact@v7
+        with:
+          name: arrow-escape-build
+          path: |
+            app/build/outputs/apk/debug/*.apk
+            app/build/outputs/bundle/release/*.aab
+            app/build/outputs/mapping/release/mapping.txt
+
+      - name: Upload test and lint reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: arrow-escape-reports
+          path: |
+            core/engine/build/reports/tests/
+            app/build/reports/
+            app/build/test-results/

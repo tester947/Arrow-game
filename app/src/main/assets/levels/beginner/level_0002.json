@@ -1,0 +1,17 @@
+{
+  "id": 2,
+  "generatorVersion": 1,
+  "boardSize": 8,
+  "difficulty": "beginner",
+  "seed": 1000209465,
+  "arrows": [
+    {"id":1,"row":0,"col":4,"direction":"LEFT","length":3},
+    {"id":2,"row":0,"col":7,"direction":"UP","length":3},
+    {"id":3,"row":2,"col":2,"direction":"UP","length":2},
+    {"id":4,"row":3,"col":1,"direction":"DOWN","length":3},
+    {"id":5,"row":3,"col":7,"direction":"UP","length":3},
+    {"id":6,"row":6,"col":2,"direction":"DOWN","length":3},
+    {"id":7,"row":6,"col":7,"direction":"RIGHT","length":2},
+    {"id":8,"row":7,"col":2,"direction":"RIGHT","length":3}
+  ]
+}
