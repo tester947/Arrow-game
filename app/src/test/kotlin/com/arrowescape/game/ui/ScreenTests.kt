@@ -7,6 +7,7 @@ import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.isNotEnabled
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -89,7 +90,7 @@ class ScreenTests : AppTestBase() {
         reachHome()
         click("claim_daily_reward")
         rule.waitUntil(5_000) { io { container.progress.wallet.first() }.coins == WalletEntity.STARTING_COINS + 20 }
-        node("claim_daily_reward").assertIsNotEnabled()
+        waitForMatch("claim_daily_reward", isNotEnabled())
         container.day += 1
         rule.activityRule.scenario.recreate()
         waitFor("home_screen")
@@ -319,11 +320,12 @@ class ScreenTests : AppTestBase() {
         node("buy_hints_3").assertIsNotEnabled() // 100 coins < 120
         clickScrolled("watch_ad_coins")
         rule.waitUntil(5_000) { io { container.progress.wallet.first() }.coins == 130 }
-        node("coin_balance").assert(hasContentDescription("130 coins"))
+        waitForMatch("coin_balance", hasContentDescription("130 coins"))
         clickScrolled("buy_hints_3")
         rule.waitUntil(5_000) { io { container.progress.wallet.first() }.hints == WalletEntity.STARTING_HINTS + 3 }
-        node("coin_balance").assert(hasContentDescription("10 coins"))
+        waitForMatch("coin_balance", hasContentDescription("10 coins"))
         io { repeat(7) { i -> container.progress.grantAdReward("t$i", RewardKind.COINS) } }
+        waitForMatch("coin_balance", hasContentDescription("220 coins"))
         clickScrolled("theme_ocean_buy")
         rule.waitUntil(5_000) { io { container.settings.current() }.selectedTheme == "ocean" }
         waitFor("theme_ocean_selected")

@@ -1,5 +1,6 @@
 package com.arrowescape.game.ui
 
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasTestTag
@@ -33,6 +34,11 @@ abstract class AppTestBase {
     }
 
     fun node(tag: String): SemanticsNodeInteraction = rule.onNodeWithTag(tag)
+
+    /** Waits for the UI to catch up with a state change, e.g. after a database write. */
+    fun waitForMatch(tag: String, matcher: SemanticsMatcher, timeoutMs: Long = 5_000) {
+        rule.waitUntil(timeoutMs) { rule.onAllNodes(hasTestTag(tag) and matcher).fetchSemanticsNodes().isNotEmpty() }
+    }
 
     fun click(tag: String) {
         waitFor(tag)
