@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">बोर्ड साफ़ करें। एक बार में एक तीर।</string>
+
+    <string name="splash_loading_db">आपका सेव तैयार हो रहा है…</string>
+    <string name="splash_loading_progress">प्रगति लोड हो रही है…</string>
+    <string name="splash_checking_levels">%1$d लेवल जाँचे जा रहे हैं…</string>
+    <string name="splash_error">कुछ गेम फ़ाइलें गायब या खराब हैं। कृपया Google Play से ऐप फिर से इंस्टॉल करें।</string>
+    <string name="retry">फिर से कोशिश करें</string>
+
+    <string name="skip">छोड़ें</string>
+    <string name="next">आगे</string>
+    <string name="back">वापस</string>
+    <string name="onboarding_how_title">कैसे खेलें</string>
+    <string name="onboarding_how_body">हर तीर उसी दिशा में खिसकता है जिधर वह इशारा करता है। जिस तीर का किनारे तक रास्ता खाली हो, उसे टैप करें और वह बाहर निकल जाएगा। जीतने के लिए सभी तीर हटाएँ।</string>
+    <string name="onboarding_demo_title">तीरों को चलते देखें</string>
+    <string name="onboarding_demo_body">रास्ता खाली हो तो तीर निकल जाता है। अगर बीच में कोई और तीर हो, तो वह टकराकर लौट आता है और आपका एक दिल कम हो जाता है।</string>
+    <string name="onboarding_tutorial_title">खुद आज़माएँ</string>
+    <string name="onboarding_tutorial_body">वह तीर ढूँढें जो सबसे पहले निकल सकता है।</string>
+    <string name="onboarding_tutorial_done">बहुत बढ़िया! आप तैयार हैं।</string>
+    <string name="onboarding_prefs_title">आपकी पसंद</string>
+    <string name="onboarding_prefs_body">आप इन्हें कभी भी सेटिंग्स में बदल सकते हैं।</string>
+    <string name="start_playing">खेलना शुरू करें</string>
+
+    <string name="continue_level">जारी रखें · लेवल %1$d</string>
+    <string name="campaign">कैंपेन</string>
+    <string name="daily_challenge">दैनिक चुनौती</string>
+    <string name="daily_reward">दैनिक इनाम</string>
+    <string name="daily_reward_claim">%1$d सिक्के लें</string>
+    <string name="daily_reward_claimed">कल फिर आएँ</string>
+    <string name="daily_reward_streak">दिन %1$d की लगातार श्रृंखला</string>
+    <string name="daily_reward_bonus_hint">7वें दिन +1 संकेत बोनस!</string>
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="shop">दुकान</string>
+    <string name="coins_count">%1$d सिक्के</string>
+    <string name="hints_count">%1$d संकेत</string>
+    <string name="all_levels_done">सभी लेवल पूरे!</string>
+    <string name="offline_badge">ऑफ़लाइन। गेम सामान्य रूप से चलता है।</string>
+
+    <string name="campaign_progress">%1$d / %2$d लेवल · %3$d ★</string>
+    <string name="section_levels">लेवल %1$d–%2$d · %3$d×%3$d बोर्ड</string>
+    <string name="locked">बंद</string>
+    <string name="section_locked_hint">खोलने के लिए लेवल %1$d पूरा करें</string>
+    <string name="page_n">पेज %1$d / %2$d</string>
+    <string name="levels_range">लेवल %1$d–%2$d</string>
+    <string name="previous_page">पिछला पेज</string>
+    <string name="next_page">अगला पेज</string>
+    <string name="level_locked_desc">लेवल %1$d, बंद</string>
+    <string name="level_stars_desc">लेवल %1$d, %2$d सितारे</string>
+    <string name="level_open_desc">लेवल %1$d, पूरा नहीं हुआ</string>
+
+    <string name="difficulty_tutorial">ट्यूटोरियल</string>
+    <string name="difficulty_beginner">शुरुआती</string>
+    <string name="difficulty_easy">आसान</string>
+    <string name="difficulty_medium">मध्यम</string>
+    <string name="difficulty_hard">कठिन</string>
+    <string name="difficulty_expert">विशेषज्ञ</string>
+    <string name="difficulty_daily">दैनिक</string>
+
+    <string name="game_title">लेवल %1$d · %2$s</string>
+    <string name="daily_title">दैनिक · %1$s</string>
+    <string name="moves_n">चालें %1$d</string>
+    <string name="arrows_left">%1$d तीर बाकी</string>
+    <string name="mistakes_desc">%2$d में से %1$d गलतियाँ</string>
+    <string name="hint">संकेत</string>
+    <string name="undo">पूर्ववत</string>
+    <string name="restart">फिर से शुरू</string>
+    <string name="pause">रोकें</string>
+    <string name="arrow_desc">%1$s की ओर तीर, लंबाई %2$d</string>
+    <string name="arrow_desc_hint">%1$s की ओर तीर, लंबाई %2$d। संकेत: यह निकल सकता है।</string>
+    <string name="direction_up">ऊपर</string>
+    <string name="direction_down">नीचे</string>
+    <string name="direction_left">बाएँ</string>
+    <string name="direction_right">दाएँ</string>
+    <string name="board_desc">पहेली बोर्ड, %1$d गुणा %1$d</string>
+
+    <string name="paused">रुका हुआ</string>
+    <string name="resume">जारी रखें</string>
+    <string name="sound">आवाज़</string>
+    <string name="vibration">कंपन</string>
+    <string name="exit_home">होम पर जाएँ</string>
+
+    <string name="hint_title">संकेत चाहिए?</string>
+    <string name="hint_body">संकेत ऐसा तीर दिखाता है जो अभी निकल सकता है और बताता है क्यों।</string>
+    <string name="hint_use">संकेत इस्तेमाल करें (%1$d बाकी)</string>
+    <string name="hint_buy">%1$d सिक्कों में 1 संकेत खरीदें</string>
+    <string name="hint_watch_ad">मुफ़्त संकेत के लिए विज्ञापन देखें</string>
+    <string name="hint_not_enough">पर्याप्त सिक्के नहीं हैं। लेवल पूरे करके और कमाएँ।</string>
+    <string name="hint_reward_received">आपको एक मुफ़्त संकेत मिला!</string>
+    <string name="hint_explain_edge">यह तीर किनारे पर %1$s की ओर है, इसलिए यह तुरंत निकल सकता है।</string>
+    <string name="hint_explain_path">यह तीर %1$s की ओर है और इसके सिर से किनारे तक के सभी %2$d खाने खाली हैं, इसलिए इसे कुछ नहीं रोकता।</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="got_it">समझ गया</string>
+
+    <string name="level_complete">लेवल पूरा!</string>
+    <string name="daily_complete">दैनिक चुनौती पूरी!</string>
+    <string name="result_moves">चालें</string>
+    <string name="result_time">समय</string>
+    <string name="result_coins">सिक्के</string>
+    <string name="result_mistakes">गलतियाँ</string>
+    <string name="new_best">नया सर्वश्रेष्ठ!</string>
+    <string name="next_level">अगला लेवल</string>
+    <string name="replay">फिर से खेलें</string>
+    <string name="home">होम</string>
+    <string name="level_failed">दिल खत्म</string>
+    <string name="level_failed_body">तीन तीर आपस में टकरा गए। अपनी आखिरी चाल वापस लें या फिर से कोशिश करें।</string>
+    <string name="retry_level">फिर से खेलें</string>
+    <string name="undo_last_move">आखिरी चाल वापस लें</string>
+    <string name="level_map">लेवल मैप</string>
+    <string name="stars_desc">3 में से %1$d सितारे</string>
+
+    <string name="daily_today">आज की पहेली</string>
+    <string name="daily_board">%1$d×%1$d बोर्ड · इनाम %2$d सिक्के</string>
+    <string name="daily_play">आज की पहेली खेलें</string>
+    <string name="daily_completed_today">आज पूरा · %2$s में %1$d ★</string>
+    <string name="daily_streak">दैनिक श्रृंखला: %1$d दिन</string>
+    <string name="daily_history">चुनौती इतिहास</string>
+    <string name="daily_history_empty">अभी तक कोई चुनौती पूरी नहीं हुई।</string>
+
+    <string name="shop_hint_packs">संकेत पैक</string>
+    <string name="shop_hint_pack">%1$d संकेत</string>
+    <string name="shop_buy_for">%1$d सिक्के</string>
+    <string name="shop_themes">बोर्ड थीम</string>
+    <string name="shop_select">लगाएँ</string>
+    <string name="shop_selected">लगी हुई</string>
+    <string name="shop_free_coins">मुफ़्त सिक्के</string>
+    <string name="shop_watch_ad_coins">%1$d सिक्कों के लिए विज्ञापन देखें</string>
+    <string name="shop_purchase_done">खरीदारी पूरी</string>
+    <string name="shop_ad_reward">+%1$d सिक्के जोड़े गए</string>
+    <string name="theme_classic">क्लासिक</string>
+    <string name="theme_ocean">समुद्र</string>
+    <string name="theme_sunset">सूर्यास्त</string>
+    <string name="theme_forest">जंगल</string>
+    <string name="theme_neon">नियॉन</string>
+
+    <string name="stats">आँकड़े</string>
+    <string name="stat_completed">पूरे लेवल</string>
+    <string name="stat_stars">कमाए सितारे</string>
+    <string name="stat_moves">कुल चालें</string>
+    <string name="stat_best_time">सबसे तेज़ समय</string>
+    <string name="stat_play_time">खेलने का समय</string>
+    <string name="stat_mistakes">गलतियाँ</string>
+    <string name="stat_hints">इस्तेमाल किए संकेत</string>
+    <string name="stat_daily">दैनिक चुनौतियाँ</string>
+    <string name="stat_perfect">परफ़ेक्ट (3 ★)</string>
+    <string name="achievements">उपलब्धियाँ</string>
+    <string name="achievement_first">पहला निकास: लेवल 1 पूरा करें</string>
+    <string name="achievement_10">शुरुआत: 10 लेवल पूरे करें</string>
+    <string name="achievement_100">शतक: 100 लेवल पूरे करें</string>
+    <string name="achievement_500">तीर मास्टर: 500 लेवल पूरे करें</string>
+    <string name="achievement_1000">लीजेंड: कैंपेन के सभी लेवल पूरे करें</string>
+    <string name="achievement_perfect_10">तेज़ नज़र: 10 परफ़ेक्ट लेवल</string>
+    <string name="achievement_perfect_100">बेदाग़: 100 परफ़ेक्ट लेवल</string>
+    <string name="achievement_daily_3">आदत: 3 दिन की दैनिक श्रृंखला</string>
+    <string name="achievement_daily_7">समर्पित: 7 दिन की दैनिक श्रृंखला</string>
+    <string name="achievement_expert">विशेषज्ञ निकास: एक विशेषज्ञ लेवल पूरा करें</string>
+    <string name="none">—</string>
+
+    <string name="music">संगीत</string>
+    <string name="sound_effects">साउंड इफ़ेक्ट</string>
+    <string name="notifications">दैनिक रिमाइंडर</string>
+    <string name="notifications_desc">दैनिक चुनौती तैयार होने पर एक हल्का रिमाइंडर</string>
+    <string name="notifications_denied">सिस्टम सेटिंग्स में इस ऐप की सूचनाएँ बंद हैं।</string>
+    <string name="language">भाषा</string>
+    <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="language_en">English</string>
+    <string name="language_hi">हिन्दी (Hindi)</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="privacy_options">विज्ञापन गोपनीयता विकल्प</string>
+    <string name="backup_progress">प्रगति को फ़ाइल में सेव करें</string>
+    <string name="restore_progress">फ़ाइल से प्रगति वापस लाएँ</string>
+    <string name="backup_done">प्रगति सेव हो गई</string>
+    <string name="restore_done">प्रगति वापस आ गई</string>
+    <string name="restore_failed">यह फ़ाइल सही Arrow Escape बैकअप नहीं है।</string>
+    <string name="delete_data">लोकल गेम डेटा मिटाएँ</string>
+    <string name="delete_confirm_title">सारी प्रगति मिटाएँ?</string>
+    <string name="delete_confirm_body">इससे इस डिवाइस से लेवल, सितारे, सिक्के, संकेत और सेटिंग्स हट जाएँगी। इसे वापस नहीं किया जा सकता।</string>
+    <string name="delete">मिटाएँ</string>
+    <string name="version">संस्करण %1$s</string>
+    <string name="open_online">ऑनलाइन संस्करण खोलें</string>
+
+    <string name="ad_offline_title">आप ऑफ़लाइन हैं</string>
+    <string name="ad_offline_body">विज्ञापनों के लिए इंटरनेट चाहिए। Arrow Escape का बाकी सब ऑफ़लाइन चलता है।</string>
+    <string name="ad_unavailable_title">अभी कोई विज्ञापन उपलब्ध नहीं</string>
+    <string name="ad_unavailable_body">इस समय दिखाने के लिए कोई विज्ञापन नहीं है। आप फिर से कोशिश कर सकते हैं या बिना विज्ञापन के खेलते रह सकते हैं।</string>
+    <string name="retry_ad">विज्ञापन फिर से आज़माएँ</string>
+    <string name="continue_without_ad">बिना विज्ञापन जारी रखें</string>
+    <string name="ad_loading">विज्ञापन लोड हो रहा है…</string>
+
+    <string name="notification_channel">दैनिक चुनौती</string>
+    <string name="notification_title">आपकी दैनिक पहेली तैयार है</string>
+    <string name="notification_body">आज की Arrow Escape चुनौती के साथ अपनी श्रृंखला जारी रखें।</string>
+</resources>
