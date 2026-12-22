@@ -224,10 +224,14 @@ class ScreenTests : AppTestBase() {
         click("continue_button")
         click("hint_button")
         click("buy_hint_button")
+        // The dialog closes only once the purchase has been applied and the hint shown.
+        waitGone("hint_dialog")
         waitFor("hint_explanation")
         rule.waitUntil(5_000) { io { container.progress.wallet.first() }.coins == 50 }
         click("hint_button")
         click("buy_hint_button")
+        // Wait for this purchase's hint, not the one already on screen, before reopening the dialog.
+        waitGone("hint_dialog")
         waitFor("hint_explanation")
         rule.waitUntil(5_000) { io { container.progress.wallet.first() }.coins == 0 }
         click("hint_button")
